@@ -16,7 +16,7 @@
 
 ## 版本历史
 
-详见**[CHANGELOG.md](./CHANGELOG.md)** 。
+详见 **[CHANGELOG.md](./CHANGELOG.md)** 。
 
 ## 快速开始
 
